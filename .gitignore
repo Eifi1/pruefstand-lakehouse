@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+data/
+hs_err_pid*.log
+replay_pid*.log
+.terraform/
+*.tfstate*
+*.tfvars
+.pytest_cache/
